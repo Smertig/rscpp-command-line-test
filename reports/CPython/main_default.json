@@ -39296,6 +39296,21 @@
             "commit_ref": "49a344e67cd81fdf5bd16669c9ea65c47003a969",
             "commit_message": "gh-162350: Use AC for array.array constructor (#162419)\n\nThis fixes it's signature and adds also support for Vectorcall protocol.\n\nCo-authored-by: Cody Maloney <cmaloney@users.noreply.github.com>",
             "commit_timestamp": 1795839353.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1795903577.659554,
+            "elapsed_time": 16.246920585632324,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 705.7733535766602,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "a32f37ed99a37d188897b6071020007ec91cdb29",
+            "commit_message": "gh-162350: Add AC vectorcall for operator.itemgetter / attrgetter (#162486)\n\nReplace hand-written `itemgetter` and `attrgetter` with Argument Clinic + vectorcall. Rename with `as itemgetter_type_new` and `as attrgetter_type_new` to avoid conflict between the generated `<name>_vectorcall` name and the existing instance-call vectorcall. There is not bad argument message change.\n\nBenchmark:\n\n```\n+-----------------+--------+----------------------+\n| Benchmark       | main   | patch                |\n+=================+========+======================+\n| itemgetter(0)   | 136 ns | 109 ns: 1.25x faster |\n+-----------------+--------+----------------------+\n| attrgetter(\"x\") | 162 ns | 135 ns: 1.20x faster |\n+-----------------+--------+----------------------+\n| Geometric mean  | (ref)  | 1.22x faster         |\n+-----------------+--------+----------------------+\n```\n\n```python\nimport pyperf\n\nSETUP = \"\"\"\nimport operator\nclass C:\n    x = 1\nc = C()\n\"\"\"\n\nCASES = [\n    ('itemgetter(0)', 'operator.itemgetter(0)'),\n    ('attrgetter(\"x\")', 'operator.attrgetter(\"x\")')\n]\n\nrunner = pyperf.Runner()\nfor name, stmt in CASES:\n    runner.timeit(name, stmt=stmt, setup=SETUP)\n```",
+            "commit_timestamp": 1795887851.0
         }
     ]
 }
