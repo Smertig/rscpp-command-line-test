@@ -39341,6 +39341,21 @@
             "commit_ref": "0423fc6ca4e689c82b038133bb8a3717306f140c",
             "commit_message": "gh-136728: Modernise `multissltests.py` (#162162)",
             "commit_timestamp": 1795969945.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796043611.835467,
+            "elapsed_time": 11.93720817565918,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 538.8134307861328,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "352cc06f546f0ee89b5a48010bf5f27311bf1d55",
+            "commit_message": "Do not rerun failed tests in regrtest on worker bug (#162780)\n\nWhen a test fails with \"worker bug\", no longer reruns failed tests in\nverbose mode. Previously, re-running tests in verbose mode failed to\nrun a test called \"<regrtest worker>\".",
+            "commit_timestamp": 1796036806.0
         }
     ]
 }
