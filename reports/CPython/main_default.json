@@ -39356,6 +39356,21 @@
             "commit_ref": "352cc06f546f0ee89b5a48010bf5f27311bf1d55",
             "commit_message": "Do not rerun failed tests in regrtest on worker bug (#162780)\n\nWhen a test fails with \"worker bug\", no longer reruns failed tests in\nverbose mode. Previously, re-running tests in verbose mode failed to\nrun a test called \"<regrtest worker>\".",
             "commit_timestamp": 1796036806.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796103318.261919,
+            "elapsed_time": 19.416191816329956,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 609.6178817749023,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "44c154ad6c3de3b6c35eb16d33b7adb9d63574a7",
+            "commit_message": "gh-162711: Only record branch history when tier 2 is enabled (#162804)",
+            "commit_timestamp": 1796095060.0
         }
     ]
 }
