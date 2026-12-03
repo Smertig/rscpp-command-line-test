@@ -39386,6 +39386,21 @@
             "commit_ref": "c8d892ed533225b85ac4765e95ea2ca1b6df5e9d",
             "commit_message": "gh-158660: Add can_shrink parameter to list_resize() (#162969)\n\nPyListBuilder uses can_shrink=0 (only shrink the list in Finish()),\nwhereas existing PyList functions, such as PyList_Append() and\nPyList_Extend(), use can_shrink=1 for backward compatibility.\n\n* Add list_shrink() function.\n* Add tests on list methods shrinking the list.\n* Add builder.get_allocated() in _testcapi.\n* list_ass_subscript_lock_held() avoids Py_SET_SIZE() and pass\n  directly the new size to list_resize().",
             "commit_timestamp": 1796215820.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796317554.467513,
+            "elapsed_time": 16.218284368515015,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 650.1871948242188,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "828c15392fdc0a80574cd6948759cb404ab9e636",
+            "commit_message": "gh-139122: Restore generic attribute initialization of C UUIDs (#160203)\n\nCo-authored-by: B\u00e9n\u00e9dikt Tran <10796600+picnixz@users.noreply.github.com>",
+            "commit_timestamp": 1796309584.0
         }
     ]
 }
