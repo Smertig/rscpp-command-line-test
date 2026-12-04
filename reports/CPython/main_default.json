@@ -39416,6 +39416,21 @@
             "commit_ref": "f16b34a4c266245d6780d934f1d3de6783a656f0",
             "commit_message": "gh-162724: Free per-thread Tcl resources at thread exit in tkinter (GH-162725)\n\nCall Tcl_FinalizeThread() when the Python thread state is cleared at the\nend of a thread which made calls to a Tcl interpreter in other thread or\ncreated a Tcl interpreter, unless the thread still has a Tcl interpreter.\nThis fixes a leak of an event handle on Windows for every such thread.\n\nThe explicit _tkinter._finalize_thread() calls in tests are no longer\nneeded.",
             "commit_timestamp": 1796389212.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796423048.278149,
+            "elapsed_time": 15.974945545196533,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 685.0618438720703,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "47a261dafc5b84bc1e639d017286e51c1a503183",
+            "commit_message": "Fix `test_string.test_lazy_import` testing the wrong module (#163163)",
+            "commit_timestamp": 1796415076.0
         }
     ]
 }
