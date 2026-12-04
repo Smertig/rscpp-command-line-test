@@ -39401,6 +39401,21 @@
             "commit_ref": "828c15392fdc0a80574cd6948759cb404ab9e636",
             "commit_message": "gh-139122: Restore generic attribute initialization of C UUIDs (#160203)\n\nCo-authored-by: B\u00e9n\u00e9dikt Tran <10796600+picnixz@users.noreply.github.com>",
             "commit_timestamp": 1796309584.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796392186.253473,
+            "elapsed_time": 15.056977987289429,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 639.1655883789062,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "f16b34a4c266245d6780d934f1d3de6783a656f0",
+            "commit_message": "gh-162724: Free per-thread Tcl resources at thread exit in tkinter (GH-162725)\n\nCall Tcl_FinalizeThread() when the Python thread state is cleared at the\nend of a thread which made calls to a Tcl interpreter in other thread or\ncreated a Tcl interpreter, unless the thread still has a Tcl interpreter.\nThis fixes a leak of an event handle on Windows for every such thread.\n\nThe explicit _tkinter._finalize_thread() calls in tests are no longer\nneeded.",
+            "commit_timestamp": 1796389212.0
         }
     ]
 }
