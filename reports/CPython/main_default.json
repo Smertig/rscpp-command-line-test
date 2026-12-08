@@ -39506,6 +39506,21 @@
             "commit_ref": "fca7219baf8ed211a7f3b74d4a81203230f1ac86",
             "commit_message": "gh-163181: Update Windows builds to use Tcl/Tk 9.0.5 (#163226)",
             "commit_timestamp": 1796631566.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796702614.689445,
+            "elapsed_time": 23.283833503723145,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 639.5823669433594,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "2f1f66e3c370e9d0dd90c371bb5fd519c7948072",
+            "commit_message": "gh-163274: Fix socket test_idna() (#163300)\n\nUse socket_helper.transient_internet() on all socket operations,\ninstead of using it on the first test resolving python.org.",
+            "commit_timestamp": 1796694522.0
         }
     ]
 }
