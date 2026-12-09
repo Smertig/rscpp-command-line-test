@@ -39521,6 +39521,21 @@
             "commit_ref": "2f1f66e3c370e9d0dd90c371bb5fd519c7948072",
             "commit_message": "gh-163274: Fix socket test_idna() (#163300)\n\nUse socket_helper.transient_internet() on all socket operations,\ninstead of using it on the first test resolving python.org.",
             "commit_timestamp": 1796694522.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1796778904.818198,
+            "elapsed_time": 16.455400705337524,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 706.4394683837891,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "4f2ab514693748456eb28ff1cfe2f8a4911093e4",
+            "commit_message": "gh-162859: Fix race in multiprocessing test_interrupt() (#163358)\n\nThe child set its event and then called time.sleep(100). If the parent's\nSIGINT arrived after the child's last check for pending signals but before\nthe sleep syscall started, the Python handler only recorded the signal and\nthe child slept for the whole 100 seconds, so join() timed out.\n\nWait for SIGINT on the read end of a pipe registered with\nsignal.set_wakeup_fd() instead: the C signal handler writes to it whenever\nthe signal arrives, so the read returns and KeyboardInterrupt is raised.",
+            "commit_timestamp": 1796771236.0
         }
     ]
 }
