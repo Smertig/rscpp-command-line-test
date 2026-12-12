@@ -39581,6 +39581,21 @@
             "commit_ref": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
             "commit_message": "gh-156513: Match a backreference case-insensitively as a literal (GH-156514)\n\nsre_lower_unicode() now returns the lowercase of the simple case folding of\nthe character, computed by the new _PyUnicode_ToFoldedLowercase(), with the\nfour pairs which no case mapping unifies hardcoded.  The key is the same for\nall characters matched case-insensitively, so a backreference matches what a\nliteral matches: (?i)(.)\\1 matches '\u03c2\u03c3' as (?i)\u03c2 already matched '\u03c3'.\n\n_casefix._EXTRA_CASES is no longer needed and is removed, together with the\nalternatives which the compiler expanded a literal into.  Its generator now\nemits no table, but keeps computing the groups of characters which have to be\nmatched case-insensitively, and fails if sre_lower_unicode() does not fold\nsuch a group to a single code.\n\nCo-authored-by: Claude Opus 5 (1M context) <noreply@anthropic.com>",
             "commit_timestamp": 1797004332.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797097746.194983,
+            "elapsed_time": 15.436462879180908,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 692.365592956543,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "a9b5de416677952acc3539808c727c40569fd02c",
+            "commit_message": "gh-163474: Handle an indeterminate SC_IOV_MAX in asyncio (#163487)\n\n* gh-163474: Handle an indeterminate SC_IOV_MAX in asyncio\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\n\n* Test writelines() with more buffers than SC_IOV_MAX\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\n\n---------\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\nCo-authored-by: Andrew Svetlov <andrew.svetlov@gmail.com>",
+            "commit_timestamp": 1797092775.0
         }
     ]
 }
