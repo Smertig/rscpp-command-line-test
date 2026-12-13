@@ -39596,6 +39596,21 @@
             "commit_ref": "a9b5de416677952acc3539808c727c40569fd02c",
             "commit_message": "gh-163474: Handle an indeterminate SC_IOV_MAX in asyncio (#163487)\n\n* gh-163474: Handle an indeterminate SC_IOV_MAX in asyncio\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\n\n* Test writelines() with more buffers than SC_IOV_MAX\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\n\n---------\n\nCo-authored-by: RealThanhNguyxn <274720769+RealThanhNguyxn@users.noreply.github.com>\nCo-authored-by: Andrew Svetlov <andrew.svetlov@gmail.com>",
             "commit_timestamp": 1797092775.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797181508.224153,
+            "elapsed_time": 14.251612186431885,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 648.5295944213867,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "fea2615f3b3b0b73b55a759b767e021a6c4b384f",
+            "commit_message": "gh-155097: Add converter and formatter parameters in csv.reader and csv.writer (GH-155099)\n\nThey are used instead of float() and str() for converting between fields and\nvalues.  Both take the 0-based position of the field in the row as the first\nargument, so the conversion can depend on the column.\n\nCo-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>",
+            "commit_timestamp": 1797180370.0
         }
     ]
 }
