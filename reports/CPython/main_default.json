@@ -39611,6 +39611,21 @@
             "commit_ref": "fea2615f3b3b0b73b55a759b767e021a6c4b384f",
             "commit_message": "gh-155097: Add converter and formatter parameters in csv.reader and csv.writer (GH-155099)\n\nThey are used instead of float() and str() for converting between fields and\nvalues.  Both take the 0-based position of the field in the row as the first\nargument, so the conversion can depend on the column.\n\nCo-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>",
             "commit_timestamp": 1797180370.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797273429.884998,
+            "elapsed_time": 17.248316764831543,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 705.0288391113281,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "0446d208f301395a8dae1a2734029d874024eda9",
+            "commit_message": "gh-163122: Vectorcall should be read w/ atomics to avoid stopping the world on assignment (#163123)\n\nVectorcall should be read w/ atomics to avoid stopping the world on assignment",
+            "commit_timestamp": 1797272488.0
         }
     ]
 }
