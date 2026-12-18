@@ -39701,6 +39701,21 @@
             "commit_ref": "49b480d995f261aeed6398f5ff39a114b2bbf148",
             "commit_message": "gh-64543: Document shell=True with a sequence in \"Frequently Used Arguments\" (GH-163900)",
             "commit_timestamp": 1797583452.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797622412.895869,
+            "elapsed_time": 23.605706214904785,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 577.3725509643555,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "4abc27aee56125fce9161eb40abba7fc8a19c84a",
+            "commit_message": "gh-160683: Stop half-closing the remote debugging interrupt socket (GH-160716)\n\nThe interrupt channel is only written by the client.  Half-closing it\non the debuggee side left the connection in FIN_WAIT_2, which Windows\nresets after 120 seconds, so an idle remote debugging session lost\nthe ability to interrupt the debuggee.\n\nCo-authored-by: pi <noreply@pi.dev>",
+            "commit_timestamp": 1797619783.0
         }
     ]
 }
