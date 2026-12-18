@@ -39686,6 +39686,21 @@
             "commit_ref": "f4502dd5253232a41af6d4d45d400dc089aa27ee",
             "commit_message": "gh-162010: Fix pending literal after failed imaplib APPEND (GH-162017)\n\nIf the APPEND command was rejected before being sent (illegal state,\ninvalid mailbox, control characters in arguments), the message literal\nwas left pending and sent with the next command.",
             "commit_timestamp": 1797526165.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797585205.833172,
+            "elapsed_time": 12.646902799606323,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 640.8306274414062,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "49b480d995f261aeed6398f5ff39a114b2bbf148",
+            "commit_message": "gh-64543: Document shell=True with a sequence in \"Frequently Used Arguments\" (GH-163900)",
+            "commit_timestamp": 1797583452.0
         }
     ]
 }
