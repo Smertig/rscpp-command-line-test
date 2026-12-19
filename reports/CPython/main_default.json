@@ -39731,6 +39731,21 @@
             "commit_ref": "1150984f40090f2cfc7a6705a2a912990d18f947",
             "commit_message": "gh-163380: Fix race conditions with WMI timeout (#163387)\n\nThere were two races, both could be triggered when the `_query_thread`\ntook long to start up (slow DLL_THREAD_ATTACH in some DLL in the process):\n1. Reading `*(struct _query_data*)param` could be a use-after-free, as\nthe main thread might have already returned after a time out.\n2. The `SetEvent()` calls could signal event handles that were already\nclosed by the main thread.\n\nBoth are fixed by transferring ownership of the memory/handles to the\nworker thread.\n\nAssisted-By: Claude Opus 5.5\nAssisted-By: Copilot MAI Code 2\n\nCo-authored-by: B\u00e9n\u00e9dikt Tran <10796600+picnixz@users.noreply.github.com>",
             "commit_timestamp": 1797669830.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797707091.832601,
+            "elapsed_time": 25.464630126953125,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 594.5342407226562,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "b22b4179408846902c9ceec81fc1f111f9ebea2b",
+            "commit_message": "gh-163952: Fix data race in UUID hash caching (#164047)\n\n* gh-163952: Fix data race in UUID hash caching\n\n* update variable id -> uuid_obj\n\n* Update Misc/NEWS.d/next/Library/2026-12-19-03-32-32.gh-issue-163952.URq7Vk.rst\n\nCo-authored-by: An Long <aisk@users.noreply.github.com>\n\n* update Uuid_set_int, include header\n\n---------\n\nCo-authored-by: An Long <aisk@users.noreply.github.com>",
+            "commit_timestamp": 1797705917.0
         }
     ]
 }
