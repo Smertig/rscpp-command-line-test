@@ -39746,6 +39746,21 @@
             "commit_ref": "b22b4179408846902c9ceec81fc1f111f9ebea2b",
             "commit_message": "gh-163952: Fix data race in UUID hash caching (#164047)\n\n* gh-163952: Fix data race in UUID hash caching\n\n* update variable id -> uuid_obj\n\n* Update Misc/NEWS.d/next/Library/2026-12-19-03-32-32.gh-issue-163952.URq7Vk.rst\n\nCo-authored-by: An Long <aisk@users.noreply.github.com>\n\n* update Uuid_set_int, include header\n\n---------\n\nCo-authored-by: An Long <aisk@users.noreply.github.com>",
             "commit_timestamp": 1797705917.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797757517.980056,
+            "elapsed_time": 16.37339425086975,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 690.8973922729492,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "f9c9b79e0aacd850a0b1e1d9e4ca3e9d755a36ab",
+            "commit_message": "gh-66842: Deduplicate the too many positional arguments code (#164089)\n\nAll three of these format the same \"takes no positional arguments\" or\n\"takes at most|exactly N positional arguments\" TypeError. Move into\na common helper to prepare for a keyword-argument hint for gh-66842.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+            "commit_timestamp": 1797727862.0
         }
     ]
 }
