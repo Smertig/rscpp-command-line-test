@@ -39776,6 +39776,21 @@
             "commit_ref": "381bacfa9ae560ed8d4f200ab2135877f9c21061",
             "commit_message": "gh-163701: Prefix all bundled Expat symbols and check them in `make smelly` (#163835)\n\n* gh-163701: Prefix all bundled Expat symbols and check them in make smelly\n\nAdd the 14 missing #defines to Modules/expat/pyexpatns.h, so that every\nglobal symbol in Modules/expat/libexpat.a starts with PyExpat_.  This\nincludes the xcs* functions dropped in gh-158881: they are hidden from\ndynamic linking, but still clash when CPython's bundled Expat is\nstatically linked together with another libexpat.\n\nTools/build/smelly.py now also checks LIBEXPAT_A, which is never part of\nlibpython, so that future Expat updates cannot reintroduce unprefixed\nsymbols unnoticed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Update Tools/build/smelly.py\n\nCo-authored-by: B\u00e9n\u00e9dikt Tran <10796600+picnixz@users.noreply.github.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: B\u00e9n\u00e9dikt Tran <10796600+picnixz@users.noreply.github.com>",
             "commit_timestamp": 1797783600.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797847829.821615,
+            "elapsed_time": 16.412484884262085,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 668.662727355957,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "bb5dc89854e9a31360b07594a0b23541cb5ef2b2",
+            "commit_message": "gh-163947: Use non-isolated mode for iOS testbed interpreter. (#163957)\n\nUse non-isolated mode for iOS testbed interpreter.",
+            "commit_timestamp": 1797836199.0
         }
     ]
 }
