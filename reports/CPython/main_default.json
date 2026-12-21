@@ -39791,6 +39791,21 @@
             "commit_ref": "bb5dc89854e9a31360b07594a0b23541cb5ef2b2",
             "commit_message": "gh-163947: Use non-isolated mode for iOS testbed interpreter. (#163957)\n\nUse non-isolated mode for iOS testbed interpreter.",
             "commit_timestamp": 1797836199.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797891993.692503,
+            "elapsed_time": 12.24050521850586,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 546.3238372802734,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "c42b8e768f20907a8eff83c9e8f5d942b6b413b8",
+            "commit_message": "gh-163764: Update to WASI SDK 35 (#163932)\n\nWASI SDK 35's wasi-libc enables cooperative threads, which use\n`context.set 1` and so need Wasmtime's component model threading\nfeature. Enabled in Platforms/WASI/wasmtime.toml and bumped the CI\nWasmtime version to 51.0.1 to make threading work.\n\nSDK 35 also reports its version with a local suffix (e.g. `35.0+m`),\nso make test_sys.test_wasi_info tolerate it.\n\n---------\n\nCo-authored-by: Brett Cannon <brett@python.org>",
+            "commit_timestamp": 1797890810.0
         }
     ]
 }
