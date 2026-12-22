@@ -39806,6 +39806,21 @@
             "commit_ref": "c42b8e768f20907a8eff83c9e8f5d942b6b413b8",
             "commit_message": "gh-163764: Update to WASI SDK 35 (#163932)\n\nWASI SDK 35's wasi-libc enables cooperative threads, which use\n`context.set 1` and so need Wasmtime's component model threading\nfeature. Enabled in Platforms/WASI/wasmtime.toml and bumped the CI\nWasmtime version to 51.0.1 to make threading work.\n\nSDK 35 also reports its version with a local suffix (e.g. `35.0+m`),\nso make test_sys.test_wasi_info tolerate it.\n\n---------\n\nCo-authored-by: Brett Cannon <brett@python.org>",
             "commit_timestamp": 1797890810.0
+        },
+        {
+            "tool_version": "252.0.20250924.231041",
+            "error_mismatch": true,
+            "project": null,
+            "timestamp": 1797933302.625833,
+            "elapsed_time": 13.468747615814209,
+            "x64": true,
+            "actual_files_count": 1,
+            "expected_files_count": null,
+            "memory_traffic": 593.815071105957,
+            "repo_url": "https://github.com/python/cpython",
+            "commit_ref": "6df65997fd9727d4943e994f9a617c7e2d65cc2b",
+            "commit_message": "gh-163144: Speed up UTF-8 code point counting (#163145)",
+            "commit_timestamp": 1797931579.0
         }
     ]
 }
